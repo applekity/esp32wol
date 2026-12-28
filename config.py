@@ -1,0 +1,29 @@
+"""ESP32 Wake-on-LAN 固件本地配置。MQTT 与主机列表由 DTU 平台下发。"""
+
+# WiFi
+WIFI_SSID = "修改成wifi名称"
+WIFI_PASSWORD = "修改成wifi密码"
+
+# DTU 平台（请按实际设备修改）
+DTU_BASE = "https://dtu.msgbox.cn"
+IMEI = "请创建设备IMEI"
+DEVICE_SECRET = "请填写设备密钥"
+DTU_POLL_INTERVAL = 60
+DTU_RETRY_INTERVAL = 10
+
+# Wake-on-LAN
+WOL_PORT = 9
+WOL_REPEAT = 3
+WOL_REPEAT_DELAY_MS = 100
+
+# 时间上报
+TIME_PUBLISH_INTERVAL = 1
+TIMEZONE_OFFSET_HOURS = 8
+NTP_HOST = "ntp.aliyun.com"
+NTP_RESYNC_INTERVAL = 6 * 60 * 60
+
+# 运行参数
+WIFI_POWER_SAVE = True
+CPU_FREQ_MHZ = 80
+MQTT_RECONNECT_INTERVAL = 5
+FIRMWARE_VERSION = "1.0.0"
